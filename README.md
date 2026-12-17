@@ -6,6 +6,8 @@ C++ solutions and tests for Days 1-12. Puzzle inputs are account-specific.
 
 ```text
 CMakeLists.txt          Root CMake build and CTest configuration
+.github/copilot-instructions.md
+                        Repository-wide Copilot instructions
 status-report.md        Puzzle progress, algorithms, and answers
 dayN/
   description.txt       Puzzle statement (Day 1 uses description.md)
